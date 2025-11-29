@@ -1,0 +1,140 @@
+/* Responsive styles */
+/* Show dropdown on hover for desktop */
+@media (min-width: 901px) {
+  .dropdown:hover .dropdown-content {
+    display: flex;
+    max-height: none;
+    opacity: 1;
+  }
+}
+@media screen and (max-width: 580px) {
+  .nav-links2 {
+    overflow-wrap: break-word;
+    text-align: center;
+  }
+  .contact-footer h2 {
+    text-align: center;
+  }
+  .submit-btn {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 100%;
+  }
+  .access {
+    margin-bottom: 10px;
+    text-align: center;
+  }
+}
+@media screen and (max-width: 850px) {
+  .nav-links {
+    flex-direction: column;
+    display: none;
+    width: 100%;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .nav-links li {
+    width: 100%;
+  }
+
+  .nav-links li a {
+    text-align: left;
+    transition: background-color 0.3s ease;
+    display: block;
+    padding: 1rem;
+  }
+
+  .nav-links li a:hover {
+    background-color: #e10600;
+  }
+
+  .dropdown-content {
+    position: relative;
+    top: 0;
+    left: 0;
+    min-width: 0;
+    width: 100%;
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  .dropdown-content a:hover {
+    border-radius: 0;
+  }
+
+  .dropdown-content li a {
+    padding-left: 1rem;
+  }
+
+  /* Hamburger menu */
+  .hamburger {
+    display: inline-block;
+    transition: background 0.3s ease;
+    margin: 10px;
+    margin-left: 20px;
+    padding: 10px;
+  }
+
+  .hamburger:hover {
+    background-color: rgb(197, 7, 7);
+  }
+}
+
+/* Adjustments for smaller devices */
+@media (max-width: 768px) {
+  .grid-set {
+    grid-template-columns: 1fr;
+  }
+  .note-info p {
+    text-align: center;
+  }
+  .grid-item p {
+    text-align: center;
+  }
+}
+
+@media (min-width: 1200px) {
+  .slide {
+    min-width: 20%;
+  }
+}
+
+@media (max-width: 600px) {
+  .grid-set .grid-item .link-a {
+    flex-direction: column;
+  }
+}
+
+/* ===== Responsive Items ===== */
+@media (min-width: 1200px) {
+  .car-item {
+    min-width: 20%;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .car-item {
+    min-width: 25%;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .car-item {
+    min-width: 33.33%;
+  }
+}
+
+@media (min-width: 480px) and (max-width: 767px) {
+  .car-item {
+    min-width: 50%;
+  }
+}
+
+@media (max-width: 479px) {
+  .car-item {
+    min-width: 100%;
+  }
+}

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toyota Central Motors</title>
+    <link rel="shortcut icon" href="Favicon/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="CSS/style.css" type="text/css">
+    <link rel="stylesheet" href="CSS/responsiveness.css" type="text/css">
+</head>
+
+<body id="body">
+
+    <!-- Main Grid-Container -->
+    <div class="grid-container">
+        <!-- Header content -->
+        <header class="header">
+            <div class="logo">
+                <a href="https://www.toyota-central.com/"><img class="logo1" src="pictures/logo1.png" loading="lazy"
+                        alt="logo"></a>
+            </div>
+            <div class="btn-container">
+                <button onclick="toggleMode()">Toggle Dark/Light Mode</button>
+            </div>
+        </header>
+
+        <!-- Nav content -->
+        <nav>
+            <!-- Hamburger menu -->
+            <div class="hamburger" id="hamburger">&#9776;</div>
+            <ul class="nav-links" id="nav-links">
+                <li>
+                    <a href="https://www.toyota-central.com/">Home</a>
+                </li>
+                <li class="dropdown">
+                    <a href="https://www.toyota-central.com/#" class="dropdown-a">Vehicle</a>
+                    <ul class="dropdown-content">
+                        <li><a href="https://www.toyota-central.com/#sampletab1">Passanger Cars</a></li>
+                        <li><a href="https://www.toyota-central.com/#sampletab2">SUVs & 4WD 1</a></li>
+                        <li><a href="https://www.toyota-central.com/#sampletab3">Commercial Vehicles</a></li>
+                        <li><a href="https://www.toyota-central.com/Vehicle/PriceList">Pure list</a></li>
+                        <li><a href="https://www.toyota-central.com/Vehicle/CarComparision">Compare Vehicles</a></li>
+                        <li><a href="https://www.toyota-central.com/Tsure/UsedCars">Used Vehicles</a></li>
+                        <li><a href="https://www.toyota-central.com/CarFinance/CarLoan">TCM Car Finance</a></li>
+                        <li><a href="https://www.toyota-central.com/Inquiry">TCM Inquiry</a></li>
+                        <li><a href="https://www.toyota-central.com/VehicleTestDrive">Book a Test Drive</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropdown-a">4S Department</a>
+                    <ul class="dropdown-content">
+                        <li><a href="https://www.toyota-central.com/ThreeS/Sales">Sales</a></li>
+                        <li><a href="https://www.toyota-central.com/ThreeS/Services">Services</a></li>
+                        <li><a href="https://www.toyota-central.com/ThreeS/SpareParts">Spare Parts</a></li>
+                        <li><a href="https://www.toyota-central.com/ThreeS/Tsure">TSure</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="https://www.toyota-central.com/CR" class="dropdown-a">CR Department</a>
+                    <ul class="dropdown-content">
+                        <li><a href="https://www.toyota-central.com/CR">Customer Relations</a></li>
+                        <li><a href="https://www.toyota-central.com/LoyaltyClub">Loyalty Club</a></li>
+                        <li><a href="https://www.toyota-central.com/CR/CustomerEngagements">Customer Engagements</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropdown-a">About Us</a>
+                    <ul class="dropdown-content">
+                        <li><a href="https://www.toyota-central.com/AboutUs/History">History</a></li>
+                        <li><a href="https://www.toyota-central.com/TCMEvents">Awards & Events</a></li>
+                        <li><a href="https://www.toyota-central.com/AboutUs/OurCompanies">Our Group of Companies</a>
+                        </li>
+                        <li><a href="https://www.toyota-central.com/AboutUs/Message">Management Messages</a></li>
+                        <li><a href="https://www.toyota-central.com/AboutUs/FeedBack">Feedback</a></li>
+                        <li><a href="https://www.toyota-central.com/AboutUs/CustomerSuggestionForm">Customer
+                                Suggestion</a></li>
+                        <li><a href="https://www.toyota-central.com/AboutUs/Careers">Careers</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="https://www.toyota-central.com/#" class="dropdown-a">Sustainability</a>
+                    <ul class="dropdown-content">
+                        <li><a href="">Environment</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="https://www.toyota-central.com/AboutUs/ContactUs" class="dropdown-a">Contact</a>
+                    <ul class="dropdown-content">
+                        <li><a href="contact.html">📞 (+92-21) 111-786-122</a></li>
+                    </ul>
+                </li>
+                <li><a href="https://www.toyota-central.com/Appointment" class="dropdown-a">Online Appointment</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main content -->
+        <main class="main">
+            <!-- Slider -->
+            <div class="slider">
+                <div class="slide active"></div>
+                <div class="slide"></div>
+                <div class="slide"></div>
+                <button class="slider-btn prev" onclick="prevMainSlide()">❮</button>
+                <button class="slider-btn next" onclick="nextMainSlide()">❯</button>
+            </div>
+
+
+            <!-- spacer -->
+            <section class="spacer-section">
+                <div class="spacer-boxes">
+                    <div class="spacer-box">
+                        <a href="https://www.toyota-central.com/VehicleTestDrive">
+                            <h3>Book a Test Drive</h3>
+                        </a>
+                    </div>
+                    <div class="spacer-box">
+                        <a href="https://www.toyota-central.com/Vehicle/PriceList">
+                            <h3>New Vehicle's</h3>
+                            <p>Cars & MPVs, SUVs, Buses & Vans</p>
+                        </a>
+                    </div>
+                    <div class="spacer-box">
+                        <a href="https://www.toyota-central.com/Appointment">
+                            <h3>Online Appointment</h3>
+                            <p>Schedule Your Appointment Now</p>
+                        </a>
+                    </div>
+                    <div class="spacer-box">
+                        <a href="https://www.toyota-central.com/Tsure/UsedCars">
+                            <h3>Toyota Sure</h3>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Car Slider -->
+            <section class="car-slider">
+                <p class="text">Explore All Vehicles</p>
+                <div id="carSlide">
+                    <div class="car-item"><a href="https://www.toyota-central.com/Vehicle/Yaris"><img loading="lazy"
+                                src="Pictures/pic1.png" alt="Car 1">
+                            <p>Yaris 1.5</p>
+                        </a></div>
+                    <div class="car-item"><a href="https://www.toyota-central.com/Vehicle/CorollaX"><img loading="lazy"
+                                src="Pictures/pic2.png" alt="Car 2">
+                            <p>Corolla X</p>
+                        </a></div>
+                    <div class="car-item"><a href="https://www.toyota-central.com/Vehicle/CorollaCross"><img
+                                loading="lazy" src="Pictures/pic3.png" alt="Car 3">
+                            <p>Corolla Cross</p>
+                        </a></div>
+                    <div class="car-item"><a href="https://www.toyota-central.com/Vehicle/Camry"><img loading="lazy"
+                                src="Pictures/pic4.png" alt="Car 4">
+                            <p>Camry</p>
+                        </a></div>
+                    <div class="car-item"><a href="https://www.toyota-central.com/Vehicle/FortunerLegender"><img
+                                loading="lazy" src="Pictures/pic5.png" alt="Car 5">
+                            <p>Fortuner Legender</p>
+                        </a></div>
+                    <div class="car-item"><a href="https://www.toyota-central.com/Vehicle/Fortuner"><img loading="lazy"
+                                src="Pictures/pic6.png" alt="Car 6">
+                            <p>Fortuner</p>
+                        </a></div>
+                    <div class="car-item"><a href="https://www.toyota-central.com/Vehicle/Revo"><img loading="lazy"
+                                src="Pictures/pic7.png" alt="Car 7">
+                            <p>Revo</p>
+                        </a></div>
+                    <div class="car-item"><a href="https://www.toyota-central.com/Vehicle/RevoRocco"><img loading="lazy"
+                                src="Pictures/pic8.png" alt="Car 8">
+                            <p>Revo Rocco</p>
+                        </a></div>
+                    <div class="car-item"><a href="https://www.toyota-central.com/Vehicle/Hilux"><img loading="lazy"
+                                src="Pictures/pic9.png" alt="Car 9">
+                            <p>Hilux</p>
+                        </a></div>
+                    <div class="car-item"><a href="https://www.toyota-central.com/Vehicle/Hilux"><img loading="lazy"
+                                src="Pictures/pic10.png" alt="Car 10">
+                            <p>Hilux 2</p>
+                        </a>
+                    </div>
+                    <div class="car-item"><a href="https://www.toyota-central.com/Vehicle/Prado"><img loading="lazy"
+                                src="Pictures/pic12.png" alt="Car 11">
+                            <p>Prado</p>
+                        </a>
+                    </div>
+                    <div class="car-item"><a href="https://www.toyota-central.com/Vehicle/HiaceDeluxe"><img
+                                loading="lazy" src="Pictures/pic13.png" alt="Car 12">
+                            <p>HiaceDeluxe</p>
+                        </a>
+                    </div>
+                    <div class="car-item"><a href="https://www.toyota-central.com/Vehicle/Hiace"><img loading="lazy"
+                                src="Pictures/pic14.png" alt="Car 13">
+                            <p>Hiace</p>
+                        </a>
+                    </div>
+                    <div class="car-item"><a href="https://www.toyota-central.com/Vehicle/Coaster"><img loading="lazy"
+                                src="Pictures/pic15.png" alt="Car 14">
+                            <p>Coaster</p>
+                        </a>
+                    </div>
+                </div>
+                <button class="car-btn prev" id="prev-btn" onclick="prevCarSlide()">❮</button>
+                <button class="car-btn next" id="next-btn" onclick="nextCarSlide()">❯</button>
+            </section>
+
+            <!-- Service -->
+            <section class="service-section">
+                <article class="headings">
+                    <h2>TOYOTA CENTRAL MOTORS</h2>
+                    <p>Service Department</p>
+                </article>
+                <div class="grid-set">
+                    <div class="grid-item">
+                        <iframe src="https://www.youtube.com/embed/6Fcp4LVLlGo?si=_Z9EG9Mjizq2sJKo"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div class="grid-item">
+                        <p>Our aim to provide the vehicles with the Best Services on very Economical Price to our all
+                            valued
+                            customers . Our expertise, attention to detail, commitment to client and personal touch will
+                            enable them to ease and hassle free. We aim not only at providing excellent services but
+                            also at
+                            the realization of your desired services. We offer our service with highly skilled staff .We
+                            have team of highly Toyota qualified staff who are trained in customer services with high
+                            level
+                            of commitment, dedication and loyalty. As a result we are working with many Multinational
+                            Companies, National Companies, Govt. Departments Semi Government Department, NGOs’ foreign
+                            missions and other private sector, at Karachi - Pakistan with full satisfaction. We offer
+                            the
+                            following services.
+                        </p>
+                        <div class="link-a">
+                            <a href="https://www.toyota-central.com/ThreeS/Services">MORE DETAIL</a>
+                            <a href="https://www.toyota-central.com/Appointment">ONLINE APPOINTMENT</a>
+                        </div>
+                    </div>
+                </div>
+                <article class="note-info">
+                    <p>Toyota Central Motors is one of the oldest and largest dealerships
+                        successfully operating as an authorized dealership of Indus Motor Company. Starting its
+                        operations
+                        under the name of World Auto, when Toyota was managed by PMC in Pakistan Toyota Central
+                        Motors
+                        dealt
+                        in sales of all domestic Japanese vehicles and also ran auto workshop facilities at
+                        different
+                        places. After the establishment of Indus Motors Company in the year 1991, Toyota Central
+                        Motors
+                        re-vamped its entire structure and built a new showroom which was framed as per Toyota’s 4-S
+                        concept
+                        with workshop and spare parts facilities available under one roof. The trust and confidence
+                        shown by
+                        customers helped Toyota Central Motors flourish its business and within a short span became
+                        the
+                        strongest dealer of Toyota vehicles in Pakistan. Our customer’s constant support helped us
+                        extend
+                        our business and in the year 2000, we established a new dealership under the name of Toyota
+                        Society
+                        Motors on Khalid Bin Walid Road with the purpose of accommodating our valuable customers in
+                        the
+                        main
+                        auto market. Following after this, Toyota Shahrah-e-Faisal was established in 2008 with 1S
+                        facility.
+                        Call Now UAN: (+92-21) 111-786-122.</p>
+                </article>
+            </section>
+        </main>
+
+        <!-- Footer content -->
+        <footer class="footer">
+            <!-- Footer-contact section -->
+            <div class="contact-footer">
+                <form action="#" class="login-form" aria-label="Login Form" id="loginForm">
+                    <h2>Member Login</h2>
+                    <div class="input-group">
+                        <input type="text" required placeholder="Enter Username">
+                        <label for="Username">Username:</label>
+                    </div>
+                    <br>
+                    <div class="input-group">
+                        <input type="password" required placeholder="Enter Password">
+                        <label for="Password">Password:</label>
+                    </div>
+                    <br>
+                    <button class="submit-btn" type="submit">Login</button>
+                    <a class="access" href="https://www.toyota-central.com/Account/LostPassword">Can't access your
+                        account?</a>
+                </form>
+
+
+                <div class="help-footer support-footer">
+                    <h2>Help & Support</h2>
+                    <ul class="nav-links2">
+                        <li><a href="https://www.toyota-central.com/CR">&gt; Customer Relations</a></li>
+                        <li><a href="https://www.toyota-central.com/AboutUs/Feedback">&gt; Feedback</a></li>
+                        <li><a href="https://www.toyota-central.com/AboutUs/Careers">&gt; Careers</a></li>
+                        <li><a href="https://www.toyota-central.com/LoyaltyClub">&gt; Loyalty Club</a></li>
+                        <li><a href="https://www.toyota-central.com/TCMEvents">&gt; Awards & Events</a></li>
+                        <li><a href="https://www.toyota-central.com/AboutUs/ContactUs">&gt; Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="depart-footer">
+                    <h2>4S Department</h2>
+                    <ul class="nav-links2">
+                        <li><a href="https://www.toyota-central.com/ThreeS/Sales">&gt; Sales</a></li>
+                        <li><a href="https://www.toyota-central.com/ThreeS/Services">&gt; Services</a></li>
+                        <li><a href="https://www.toyota-central.com/ThreeS/Careers">&gt; Careers</a></li>
+                        <li><a href="https://www.toyota-central.com/ThreeS/SpareParts">&gt; Spare Parts</a></li>
+                        <li><a href="https://www.toyota-central.com/ThreeS/TSure">&gt; TSure</a></li>
+                    </ul>
+                </div>
+
+
+                <div class="companyinfo-footer">
+                    <h2>Toyota Central Motors</h2>
+                    <ul class="nav-links2">
+                        <li>
+                            <span>An Authorized 4S Dealership with workshop which includes Sales, Service, Genuine
+                                Toyota
+                                Spare parts, & T'Sure (Certified Used Vehicles with warranty and First Free Service)
+                                under one roof with latest technology and qualified technicians.
+                            </span>
+                        </li>
+                        <li>
+                            <span>&gt; WHATSAPP NUMBER: 0346-8218381</span>
+                        </li>
+                        <li>
+                            <span>&gt; CUSTOMER SUPPORT: 0348-1119711</span>
+                        </li>
+                        <li>
+                            <a class="last-anchor" href="https://www.toyota-central.com/Account/Signup">Don't have an
+                                account? Sign up</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+            <!-- Sub-footer section -->
+            <div class="sub-footer">
+                <div class="copy">
+                    <span>Toyota Central Motors. | Copyright 2025 |
+                        <a href="http://cibs.com.pk/">CIBS</a> |
+                        <a href="http://www.toyota-indus.com/">INDUS MOTOR COMPANY LTD.</a>
+                    </span>
+                </div>
+                <div class="social-media">
+                    <a href="https://www.facebook.com/toyotacentralmotors/"><img src="pictures/facebook.png"
+                            alt="Facebook" loading="lazy"></a>
+                    <a href="https://www.instagram.com/toyota.central.motors/"><img src="pictures/instagram.png"
+                            alt="Instagram" loading="lazy"></a>
+                    <a href="https://www.youtube.com/channel/UCtFo-UiLFrxhDtBVUMWyZOQ"><img src="pictures/youtube.png"
+                            alt="YouTube" loading="lazy"></a>
+                    <a href="https://twitter.com/ToyotaCentralM2"><img src="pictures/twitter.png" alt="Twitter"
+                            loading="lazy"></a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- External Scripts for Functionality -->
+    <script src="JavaScript/main.js"></script>
+    <script src="JavaScript/menu.js"></script>
+    <script src="JavaScript/slide.js"></script>
+
+</body>
+
+</html>
